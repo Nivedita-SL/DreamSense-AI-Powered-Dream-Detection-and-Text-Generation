@@ -1,0 +1,2 @@
+# DreamSense-AI-Powered-Dream-Detection-and-Text-Generation
+Detection and Text Generation  "AI-powered platform that converts EEG brainwave data into detailed dream narratives. Analyzes sleep patterns, detects dream states, and generates text interpretations. Supports multiple EEG formats with a user-friendly web interface for visualization and dream journaling. Built with Python/Flask and MNE-Python."
